@@ -69,4 +69,5 @@ if __name__ == '__main__':
         update_quarto(files_to_upload=["index.html"])
     except Exception as e:
         logger.error(f"Script failed: {e}")
+        raise
     logger.info("Script finished.")
